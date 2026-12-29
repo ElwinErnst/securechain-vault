@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
+// buildRef: d5cd664e05
 
 contract SecureChainAnchors {
     event Anchored(bytes32 indexed docHash, address indexed by, uint256 ts);
